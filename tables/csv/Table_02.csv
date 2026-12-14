@@ -1,0 +1,11 @@
+﻿"Table 2. Robot, workcell and software configuration."
+Parameter,Proposed setting,Unit,Verification source,Role in the study,Status
+Robot model,LR Mate 200iD (suffix to confirm),—,Variant datasheet,Kinematic chain and limits,Verify
+Degrees of freedom,6,axes,ROBOGUIDE model,State and action dimension,Verify
+Nominal reach,717,mm,Variant datasheet,Workspace bound,Verify
+Rated payload,7,kg,Datasheet + CoG/inertia,Payload scenarios S7,Verify
+Test payload,1.0 (tool + part),kg,Weighed assembly,Nominal condition,Design input
+Cell envelope,1500 × 1200,mm,ROBOGUIDE cell file,Workspace constraint,Design input
+Control period Δt,50 (initial),ms,Interface qualification,MPC and SAC update rate,Verify
+Simulator,ROBOGUIDE V10,—,Build number capture,Plant model,Verify
+Python stack,"3.x, lockfile",—,Environment export,Learning and optimisation,Verify

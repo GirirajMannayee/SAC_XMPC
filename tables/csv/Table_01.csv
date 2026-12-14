@@ -1,0 +1,10 @@
+﻿Table 1. Method families for manipulator motion generation in dynamic workcells.
+Method family,Representative studies,Adaptation mechanism,Constraint handling,Explanation output,Principal limitation
+Taught / offline-programmed paths,"[7,126]",Manual re-teaching or offline re-programming,Implicit in taught points,Program listing,Re-teaching needed for each geometric change
+Sampling-based and graph planners,"[14,15]",Re-planning in configuration space,Geometric collision checks only,Path and search tree,Post-hoc smoothing and time parameterisation
+Trajectory optimisation,"[16,17]",Re-optimisation from a seed path,Penalties or convexified constraints,Cost value,Local minima; slow reaction
+Reactive fields and velocity obstacles,"[19,21]",Instantaneous repulsion,"Heuristic, not guaranteed",Field magnitude,Local minima; weak for multi-link arms
+Model predictive control,"[33,34]",Receding-horizon re-optimisation,Hard or soft constraints in the problem,Cost terms; active constraints,"Model fidelity, solve time and weight tuning"
+Deep RL (SAC and related),"[54,56]",Learned policy from interaction,Reward penalties only,Saliency or attribution,Constraints not guaranteed; sim-to-real gap
+Learning + predictive control / safety filters,"[92,96]","Learned cost, model or proposal",Optimisation or projection,Varies; rarely logged per decision,Rejection path and audit trail rarely specified
+Present SAC–X-MPC framework,This work,SAC proposal per update,Link-wise hard constraints + supervisor,Decision record at every update,Simulator validation pending (Section 6.3)

@@ -1,0 +1,11 @@
+﻿Table 6. X-MPC and supervisor settings.
+Parameter,Symbol,Initial value,Unit,Range studied,Recorded as
+Horizon,N,10,steps,4–16,Solve time; success rate
+Step,Δ t,0.05,s,0.02–0.1,Missed deadlines
+Tracking / terminal weight,w_e / w_f,4 / 20,—,×0.25–×4,"J_{track}, final error"
+Smoothness weight,w_s,0.02,—,×0.25–×4,Jerk integral
+Risk weight,w_r,0.6,—,0–2,"J_{risk}, clearance"
+Policy-deviation weight,w_a,0.08,—,0–1,| u-u^{SAC}|
+Required clearance,d_{req},0.03,m,0.01–0.06,Count of active clearance constraints
+Residual tolerance,ε_g,2 × 10⁻³,m,—,Reason codes in the gate log
+Command deadline,t_{dl},0.8 Δt,ms,—,Deadline rejections

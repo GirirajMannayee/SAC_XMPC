@@ -1,0 +1,11 @@
+﻿Table 4. SAC hyperparameters.
+Hyperparameter,Used in planar simulation,Planned for ROBOGUIDE study,Search range,Rationale,Logged evidence
+Actor / critic layers,2 × 128 (ReLU),2 × 256 (ReLU),2–3 × 128–512,Capacity scaled to state dimension,Network hash
+"Learning rate (actor, critic, α)",1 × 10⁻³,3 × 10⁻⁴,10⁻⁴–10⁻³,Faster convergence on the small task,Loss curves per seed
+Discount γ,0.98,0.99,0.95–0.995,Episode of ≤ 80 steps,Return per seed
+Target smoothing τ,0.005,0.005,0.001–0.02,Gradual target-network tracking,Critic loss
+Replay buffer,2 × 10⁵,10⁶,10⁵–10⁶,Reuse of past transitions,Buffer occupancy
+Batch size,256,256,128–512,Gradient variance,Gradient norm
+Target entropy,−2 (= −dim A),−6 (= −dim A),−dim A ± 50 %,Standard heuristic,α trajectory
+Environment steps per seed,4 × 10⁴,Set from learning curves,—,Validation success levels off,Checked each 2000 steps
+Random seeds,5,≥ 5,≥ 5,Between-seed variance,Seed-level curves (Section 5.2)

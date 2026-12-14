@@ -1,0 +1,7 @@
+﻿Table 9. Controller configurations.
+ID,Controller,Command generation,Constraint handling,Planning budget,Evaluation restriction
+M1,Taught trajectory,"Stored points, vendor interpolation",Offline collision check,None online,—
+M2,RRT* + smoothing,Sampling planner + time parameterisation,"Geometric check, then velocity limits",Fixed iterations / time,Re-plan trigger declared
+M3,MPC-only,Eq. (14) with w_a=0,Hard constraints,"Same N, Δt as M5",—
+M4,SAC-only,Frozen policy,Reward penalties only,Policy inference,"Simulation only, safeguarded"
+M5,SAC–X-MPC + supervisor,"Eq. (14) with w_a>0, Eq. (16)",Hard constraints + gate,"Same N, Δt as M3",—

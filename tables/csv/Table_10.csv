@@ -1,0 +1,10 @@
+﻿Table 10. Outcome metrics.
+Metric,Definition,Unit,Better,Summary,Interpretation limit
+Task success,Successful trials / total,%,Higher,Proportion + Wilson CI,Success criterion predeclared
+Collision incidence,Trials with ≥1 collision / total,%,Lower,Proportion + Wilson CI,Modelled geometry only
+Minimum clearance,"Eq. (19), all bodies",mm,Higher,Median [IQR],Not a protective distance
+Tracking RMSE,"Eq. (19), joint space",rad,Lower,Mean ± SD,Reference trajectory fixed
+Path length / jerk,Eq. (20),m; rad² s⁻⁵,Lower,Median [IQR],Units declared
+Cycle time,Start to terminal event,s,Lower,Median [IQR],Failed trials reported separately
+Latency,"SAC, MPC, end-to-end",ms,Lower,"Median, P95, max",Hardware-specific
+Effort proxy,intsumdot q_i^{2}dt,rad² s⁻¹,Lower,Mean ± SD,Not energy

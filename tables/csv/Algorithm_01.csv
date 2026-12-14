@@ -1,0 +1,13 @@
+﻿Algorithm 1. Supervised SAC–X-MPC execution cycle.
+Step,Operation
+Input,"Verified robot model, frozen SAC checkpoint, MPC parameters (Table 6), obstacle estimate, limits, d_{req}"
+1,"Acquire robot and obstacle states, keeping source timestamps"
+2,"Validate message integrity, frames, units and state age; if any check fails, log the reason, request the fallback and stop this cycle"
+3,Advance the state to the actuation time with Eq. (8) and form the normalised observation of Eq. (1)
+4,Query the SAC policy for a^{SAC}_t and convert it to u^{SAC} (physical units)
+5,Build N-step robot and obstacle predictions; solve Eq. (14) with warm start
+6,"Recompute bounds, link-wise clearance and residuals independently of the solver"
+7,"If Eq. (16) holds, apply the first command; if not, issue the validated fallback"
+8,Write the decision record (Table 7) to the immutable trial log
+9,"Loop until success, collision, timeout or another predefined end condition"
+Output,"Trial and event logs, decision records and trial-level metrics"

@@ -1,0 +1,10 @@
+﻿Table 8. Test scenario matrix.
+ID,Static obstacles (n),Moving obstacles (n),Target offset,Payload,Purpose
+S1,0,0,Nominal,1.0 kg,Free-space tracking reference
+S2,1,0,Nominal,1.0 kg,Single detour
+S3,2,0,Nominal,1.0 kg,Narrow passage
+S4,0,1,Nominal,1.0 kg,Crossing obstacle
+S5,0,2,Nominal,1.0 kg,Interacting moving obstacles
+S6,1,1,±50 mm,1.0 kg,Combined geometric and target variation
+S7,1,1,Nominal,0.5–3.0 kg,Payload robustness within verified envelope
+S8,Held out,Held out,Held out,1.0 kg,Generalisation test

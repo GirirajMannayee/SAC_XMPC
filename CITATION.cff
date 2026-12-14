@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it as below."
+title: "SAC-XMPC-Sim: explainable hybrid Soft Actor-Critic and constrained MPC with supervisory command validation (simulation code and data)"
+authors:
+  - family-names: Mannayee
+    given-names: Giriraj
+    affiliation: "School of Mechanical Engineering, Vellore Institute of Technology (VIT), Vellore, India"
+version: 1.0.0
+date-released: 2026-12-14
+license: MIT
+repository-code: "https://github.com/<your-account>/SAC-XMPC-Sim"
+keywords:
+  - Soft Actor-Critic
+  - model predictive control
+  - explainable control
+  - industrial manipulator
+  - dynamic obstacle avoidance

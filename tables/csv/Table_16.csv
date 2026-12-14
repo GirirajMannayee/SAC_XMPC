@@ -1,0 +1,11 @@
+﻿"Table 16. Computation time, ablation and payload results (simulation)."
+Item,Median,95th percentile,99th percentile,Maximum,Note
+"M3 MPC-only, per update (ms)",17.1,38.7,47.9,170.7,8674 updates
+"M4 SAC-only, per update (ms)",0.02,0.04,0.07,0.2,7421 updates
+"M5 SAC–X-MPC, per update (ms)",15.3,24.2,31.1,145.8,10 218 updates; 3 deadline rejections
+"M2 RRT*, per plan (ms)",46.4,55.9,—,86.7,2793 plans
+Ablation: SAC only,Success 80.0 %,Collision 11.1 %,Timeout 8.9 %,Median d^{min} 77.0 mm,No constraint layer
+Ablation: no risk term,Success 100 %,Collision 0 %,Timeout 0 %,Median d^{min} 31.3 mm,w_r = 0
+Ablation: no supervisor,Success 100 %,Collision 0 %,Timeout 0 %,Median d^{min} 32.9 mm,Gate disabled
+Ablation: full M5,Success 100 %,Collision 0 %,Timeout 0 %,Median d^{min} 32.7 mm,0.02 rejections per trial
+Payload 0.5–3.0 kg: M3 / M4 / M5,100 / 90 / 100 %,—,—,—,Identical at every level

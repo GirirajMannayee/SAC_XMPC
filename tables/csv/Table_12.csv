@@ -1,0 +1,14 @@
+﻿Table 12. Constraint-layer benchmark outcomes (simulation).
+Configuration,Scenes,Success / collision,Median d^{min} (mm),Median time / path (s / m),Solve time P50 / P95 / max (ms),Rejections
+Surrogate proposal only,static,0 / 20,−27.8,—,—,—
+Surrogate proposal only,moving,20 / 0,163.6,2.80 / 1.18,—,—
+Surrogate proposal only,mixed,0 / 20,−26.6,—,—,—
+MPC-only,static,20 / 0,30.0,2.50 / 1.25,27.1 / 50.7 / 200.0,0
+MPC-only,moving,20 / 0,198.2,2.40 / 1.17,13.0 / 47.4 / 54.8,0
+MPC-only,mixed,20 / 0,30.5,3.35 / 1.41,45.3 / 76.7 / 313.8,0
+Proposal + MPC,static,20 / 0,30.0,3.40 / 1.29,19.6 / 29.5 / 102.6,0
+Proposal + MPC,moving,20 / 0,201.9,4.05 / 1.22,16.4 / 22.5 / 40.3,0
+Proposal + MPC,mixed,20 / 0,30.0,3.70 / 1.42,28.8 / 46.4 / 338.7,0
+Proposal + MPC + supervisor,static,20 / 0,30.0,3.40 / 1.29,19.7 / 29.5 / 102.7,1
+Proposal + MPC + supervisor,moving,20 / 0,201.9,4.05 / 1.22,16.4 / 22.6 / 40.0,0
+Proposal + MPC + supervisor,mixed,20 / 0,30.0,3.80 / 1.42,28.7 / 46.6 / 334.4,11

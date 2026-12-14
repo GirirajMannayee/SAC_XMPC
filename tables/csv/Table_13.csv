@@ -1,0 +1,9 @@
+﻿Table 13. Deadline stress test and horizon–clearance sensitivity (simulation).
+Setting,Scenes,Success / timeout / collision,Median time (s),Minimum d^{min} (mm),Solve P50 / P95 (ms),Rejections / solves
+"No deadline, N = 8, 30 mm",15,15 / 0 / 0,3.6,30.0,—,0 / 581
+"Deadline 30 ms, N = 8, 30 mm",15,0 / 15 / 0,7.0,335.4,—,1050 / 1050
+"Deadline 20 ms, N = 8, 30 mm",15,0 / 15 / 0,7.0,335.4,—,1050 / 1050
+N = 4; 10 / 30 / 50 mm,8 each,8 / 0 / 0 each,3.40 / 3.35 / 3.35,10.0 / 30.0 / 50.0,9.6 / 17.0; 9.6 / 15.1; 9.6 / 13.1,3 / 0 / 0
+N = 6; 10 / 30 / 50 mm,8 each,8 / 0 / 0 each,3.55 / 3.50 / 3.50,10.0 / 30.0 / 50.0,20.1 / 47.4; 18.1 / 28.4; 17.8 / 26.4,12 / 0 / 0
+N = 8; 10 / 30 / 50 mm,8 each,8 / 0 / 0 each,3.85 / 3.75 / 3.75,10.0 / 30.0 / 50.0,32.7 / 77.0; 28.9 / 49.0; 30.8 / 42.8,17 / 4 / 0
+N = 12; 10 / 30 / 50 mm,8 each,0 / 8 / 0 each,7.0 (timeout),345.5 / 345.5 / 331.2,133.7 / 173.7; 130.2 / 173.7; 119.6 / 150.0,560 / 559 / 559

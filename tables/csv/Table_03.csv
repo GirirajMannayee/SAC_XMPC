@@ -1,0 +1,9 @@
+﻿Table 3. Model quantities used by the predictive layer.
+Quantity,Symbol,Definition,Unit,Calibration source,Validation test
+Joint configuration,q,Six joint coordinates,rad,Robot model,Joint-limit check
+TCP transform,T^{B}_{T},"Base-to-TCP transform, Eq. (2)",—,Verified kinematic chain,Pose comparison with simulator
+Jacobian,J(q),Twist mapping,m rad⁻¹; rad rad⁻¹,Kinematic model,Finite-difference check
+Pose error,e_x,"Translation + rotation vector, Eq. (3)",m; rad,Target pose,Frame consistency
+Link clearance,d_{min},"Minimum link–obstacle distance, Eq. (6)",m,Collision geometry,Agreement with exact engine
+Uncertainty margin,m_i,"Quantile-scaled projection, Eq. (7)",m,Estimator covariance,Coverage calibration
+Delay,τ_d,Sensing-to-actuation latency,ms,Timestamp logs,Percentile distribution

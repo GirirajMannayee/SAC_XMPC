@@ -1,0 +1,8 @@
+﻿Table 7. Decision-record fields.
+Level,Field,Content,Unit,Question answered,Validation
+Policy,Attribution vector,IG or SHAP score per observation group,—,Which inputs shaped the proposal,Completeness; rank stability
+Optimisation,Cost decomposition,Six term values of Eq. (14),—,Dominant term in the correction,"Reconciliation, Eq. (17)"
+Optimisation,Active constraints,"Joint, velocity, acceleration and clearance flags",—,Binding limits,Independent recomputation
+Geometry,"Predicted clearance, TTC",Horizon minimum,m; s,Nearest planned approach,Exact-engine comparison
+Supervisor,"Decision, reason code",ACCEPT / INFEASIBLE / RESIDUAL / BOUND / STALE / DEADLINE,—,Reason for rejection,Event–metric consistency
+Provenance,"Run ID, hashes, timestamps",Code and checkpoint IDs,—,Software version behind the record,Hash match

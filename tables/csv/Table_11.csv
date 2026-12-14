@@ -1,0 +1,8 @@
+﻿Table 11. Statistical analysis plan.
+Outcome type,Estimator,Interval,Paired test,Model for matched design,Multiplicity
+"Binary (success, collision)",Proportion,Wilson score,McNemar,Mixed-effects logistic,Benjamini–Hochberg
+"Continuous, symmetric",Mean ± SD,t or bootstrap,Paired t,Linear mixed model,Benjamini–Hochberg
+"Continuous, skewed",Median [IQR],Percentile bootstrap,Wilcoxon signed-rank,Rank-based or log model,Benjamini–Hochberg
+Latency,"P50, P95, max",Bootstrap of quantile,—,Descriptive ECDF,Not tested
+Event counts,Rate per trial,Poisson exact,—,Poisson mixed model,Benjamini–Hochberg
+Explanation stability,Spearman ρ of ranks,Bootstrap,—,Descriptive,Not tested

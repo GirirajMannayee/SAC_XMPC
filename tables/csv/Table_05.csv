@@ -1,0 +1,9 @@
+﻿Table 5. Reward components of Eq. (13).
+Term,Form,Sign,Scale,Range per step,Intended behaviour
+Progress,e^{-| e_x|^{2}/σ_p^{2}},+,σ_p = 0.05 m,0–1,Approach target pose
+Velocity effort,|dot q|^{2}/σ_v^{2},−,σ_v = q̇_max,0–6,Avoid needless motion
+Acceleration effort,| u|^{2}/σ_a^{2},−,σ_a = u_max,0–6,Limit actuator demand
+Collision,mathbb{I}_{coll},−,1,0 or 1,Avoid contact (episode ends)
+Risk,"ρ_{risk}, Eq. (15)",−,"σ_d, σ_T",0–≈2 per obstacle,Keep margin and time-to-collision
+Smoothness,|Δ u|^{2}/σ_{Δ u}^{2},−,σ_Δu = 0.2 u_max,0–≈25,Penalise abrupt changes
+Goal bonus,r_{goal}mathbb{I}_{goal},+,r_goal = 10,0 or 10,Reward completion within tolerance
